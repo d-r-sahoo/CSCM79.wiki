@@ -6,4 +6,6 @@
 
 [Designing Ambient Narrative-Based Interfaces to Reflect and Motivate Physical Activity](https://doi.org/10.1145/3313831.3376478)
 
+[Enhancing Mobile Voice Assistants with WorldGaze](https://doi.org/10.1145/3313831.3376479)
+
 
