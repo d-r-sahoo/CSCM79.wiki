@@ -10,4 +10,6 @@
 
 [HeadReach: Using Head Tracking to Increase Reachability on Mobile Touch Devices](https://doi.org/10.1145/3313831.3376868)
 
+LBW [Manypulo: A Flexible System Facilitating the Creation of Interactive Physical Prototypes](https://doi.org/10.1145/3334480.3383028)
+
 
