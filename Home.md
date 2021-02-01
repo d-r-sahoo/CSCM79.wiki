@@ -8,4 +8,6 @@
 
 [Enhancing Mobile Voice Assistants with WorldGaze](https://doi.org/10.1145/3313831.3376479)
 
+[HeadReach: Using Head Tracking to Increase Reachability on Mobile Touch Devices](https://doi.org/10.1145/3313831.3376868)
+
 
