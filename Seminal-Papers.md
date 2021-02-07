@@ -1,1 +1,1 @@
-1 [The Computer for the 21st Century, Mark Weiser](https://www.lri.fr/~mbl/Stanford/CS477/papers/Weiser-SciAm.pdf)
+1 [The Computer for the 21st Century, Mark Weiser, 1991](https://www.lri.fr/~mbl/Stanford/CS477/papers/Weiser-SciAm.pdf)
