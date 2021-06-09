@@ -12,4 +12,5 @@
 
 LBW [Manypulo: A Flexible System Facilitating the Creation of Interactive Physical Prototypes](https://doi.org/10.1145/3334480.3383028)
 
-
+**UIST 2012**
+[GripSense: using built-in sensors to detect hand posture and pressure on commodity mobile phones](https://dl.acm.org/doi/10.1145/2380116.2380184)
