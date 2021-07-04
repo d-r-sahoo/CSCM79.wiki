@@ -4,6 +4,8 @@
 
 **CHI 2021**
 
+[NFCSense: Data-Defined Rich-ID Motion Sensing for Fluent Tangible Interaction Using a Commodity NFC Reader](https://doi.org/10.1145/3411764.3445214)
+
 [Figaro: A Tabletop Authoring Environment for Human-Robot Interaction](https://doi.org/10.1145/3411764.3446864)
 
 [VRtangibles: Assisting Children in Creating Virtual Scenes using Tangible Objects and Touch Input](https://doi.org/10.1145/3411763.3451671)
