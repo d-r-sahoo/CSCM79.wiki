@@ -1,6 +1,6 @@
 **2021**
 
-[Uplift: A Tangible and Immersive Tabletop System for Casual Collaborative Visual Analytics](https://ieeexplore.ieee.org/document/9229116)[YouTube](https://www.youtube.com/watch?v=Ck_V90jGfNo)
+[Uplift: A Tangible and Immersive Tabletop System for Casual Collaborative Visual Analytics](https://ieeexplore.ieee.org/document/9229116)[ (YouTube)](https://www.youtube.com/watch?v=Ck_V90jGfNo)
 
 **CHI 2021**
 
