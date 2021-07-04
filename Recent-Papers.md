@@ -20,6 +20,8 @@
 
 **CHI 2020**
 
+[PneuModule: Using Inflatable Pin Arrays for Reconfigurable Physical Controls on Pressure-Sensitive Touch Surfaces](https://doi.org/10.1145/3313831.3376838)
+
 [A Rapid Tapping Task on Commodity Smartphones to Assess Motor Fatigability](https://doi.org/10.1145/3313831.3376588)
 
 [BISHARE: Exploring Bidirectional Interactions Between Smartphones and Head-Mounted Augmented Reality](https://dl.acm.org/doi/abs/10.1145/3313831.3376233)
