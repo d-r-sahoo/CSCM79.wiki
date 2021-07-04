@@ -6,6 +6,8 @@
 
 [Figaro: A Tabletop Authoring Environment for Human-Robot Interaction](https://doi.org/10.1145/3411764.3446864)
 
+[VRtangibles: Assisting Children in Creating Virtual Scenes using Tangible Objects and Touch Input](https://doi.org/10.1145/3411763.3451671)
+
 [WallTokens: Surface Tangibles for Vertical Displays](https://doi.org/10.1145/3411764.3445404)
 
 **CHI 2020**
