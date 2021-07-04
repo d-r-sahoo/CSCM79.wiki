@@ -6,6 +6,8 @@
 
 [Figaro: A Tabletop Authoring Environment for Human-Robot Interaction](https://doi.org/10.1145/3411764.3446864)
 
+[WallTokens: Surface Tangibles for Vertical Displays](https://doi.org/10.1145/3411764.3445404)
+
 **CHI 2020**
 
 [A Rapid Tapping Task on Commodity Smartphones to Assess Motor Fatigability](https://doi.org/10.1145/3313831.3376588)
