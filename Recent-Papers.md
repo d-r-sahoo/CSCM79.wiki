@@ -1,3 +1,7 @@
+**2021**
+
+[Uplift: A Tangible and Immersive Tabletop System for Casual Collaborative Visual Analytics](https://ieeexplore.ieee.org/document/9229116)(https://www.youtube.com/watch?v=Ck_V90jGfNo)
+
 **CHI 2021**
 
 [Figaro: A Tabletop Authoring Environment for Human-Robot Interaction](https://doi.org/10.1145/3411764.3446864)
