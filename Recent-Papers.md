@@ -12,6 +12,8 @@
 
 [Understanding the Design Space of Embodied Passwords based on Muscle Memory](https://doi.org/10.1145/3411764.3445773)
 
+[Towards On-the-wall Tangible Interaction: Using Walls as Interactive, Dynamic, and Responsive User Interface](https://doi.org/10.1145/3411763.3451586)
+
 [TUI as Social Entity: a Study of Joint-actuation and Turn-taking-actuation in Actuated-interfaces](https://doi.org/10.1145/3411764.3445468) 
 
 **CHI 2020**
