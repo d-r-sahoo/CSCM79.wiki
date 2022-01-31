@@ -15,3 +15,5 @@
 [Smart Bike](https://swanseauniversity-my.sharepoint.com/:v:/g/personal/d_r_sahoo_swansea_ac_uk/EVI0h8bM7nhEvmT4juL1As0B4eFErzoI7K4uWcth7iAHUQ?e=ttNZQX)
 
 [Fitness Form Monitor](https://swanseauniversity-my.sharepoint.com/:v:/g/personal/d_r_sahoo_swansea_ac_uk/EaOyPbVWDJlOkiMwV1ItJSkBGDl9U0DRAvhzn7SYzTDfOQ?e=ZimHXU)
+
+[Wrist_Assist](https://swanseauniversity-my.sharepoint.com/:v:/g/personal/d_r_sahoo_swansea_ac_uk/ER9SDsU1PB5Di-xW1y7DDP0BZL0ty5L2kc3dnHdnWS6DSw?e=X10dJO)
