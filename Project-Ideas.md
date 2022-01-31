@@ -4,4 +4,6 @@ UIST'15 [LineFORM: Actuated Curve Interfaces for Display, Interaction, and Const
 
 [ClicBot](https://keyirobot.com/en-gb) on [YouTube](https://www.youtube.com/playlist?list=PL4JN4Jk0jUnDL7ZOwfpbsVNeUrpE8V_G_) and [KickStarter](https://www.kickstarter.com/projects/keyitechnology/clicbot-the-best-educational-robot-ever).
 
-[Robots in KickStarter](https://www.kickstarter.com/discover/tags/robots?ref=discovery_overlay)
+[Robots on KickStarter](https://www.kickstarter.com/discover/tags/robots?ref=discovery_overlay)
+
+[Robots on IndieGoGo](https://www.indiegogo.com/explore/all?project_type=campaign&project_timing=all&sort=trending&q=robot)
