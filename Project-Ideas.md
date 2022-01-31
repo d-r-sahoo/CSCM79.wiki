@@ -6,4 +6,4 @@ UIST'15 [LineFORM: Actuated Curve Interfaces for Display, Interaction, and Const
 
 [Robots on KickStarter](https://www.kickstarter.com/discover/tags/robots?ref=discovery_overlay)
 
-[Robots on IndieGoGo](https://www.indiegogo.com/explore/all?project_type=campaign&project_timing=all&sort=trending&q=robot)
+[Robots on Indiegogo](https://www.indiegogo.com/explore/all?project_type=campaign&project_timing=all&sort=trending&q=robot)
